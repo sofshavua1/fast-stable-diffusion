@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אפליקציית הפתקים שלי</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 הפתקים שלי</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="חיפוש פתקים...">
+            </div>
+        </header>
+
+        <div class="add-note-section">
+            <button id="addNoteBtn" class="btn-primary">+ פתק חדש</button>
+        </div>
+
+        <div id="noteModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle">פתק חדש</h2>
+                <form id="noteForm">
+                    <div class="form-group">
+                        <label for="noteTitle">כותרת:</label>
+                        <input type="text" id="noteTitle" required placeholder="הזן כותרת לפתק">
+                    </div>
+                    <div class="form-group">
+                        <label for="noteContent">תוכן:</label>
+                        <textarea id="noteContent" rows="8" required placeholder="כתוב את תוכן הפתק כאן..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">שמור</button>
+                        <button type="button" id="cancelBtn" class="btn-secondary">ביטול</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="notesContainer" class="notes-grid">
+            <!-- הפתקים יוצגו כאן -->
+        </div>
+
+        <div id="emptyState" class="empty-state">
+            <div class="empty-icon">📋</div>
+            <h2>אין פתקים עדיין</h2>
+            <p>לחץ על "פתק חדש" כדי להתחיל</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
