@@ -1,6 +1,6 @@
 """Bankroll management for betting."""
 
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from enum import Enum
@@ -298,7 +298,3 @@ class BankrollManager:
 
         with open(filepath, 'w') as f:
             json.dump(data, f, indent=2)
-
-
-# Type hint fix
-from typing import Tuple
